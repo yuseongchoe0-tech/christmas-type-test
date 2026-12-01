@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b35">
+<title>나의 크리스마스 유형 테스트</title>
+<style>
+:root{--pine:#123b35;--pine2:#1e594d;--cream:#fffaf0;--paper:#fffdf8;--red:#bd514c;--gold:#e3b968;--ink:#233b36;--muted:#71827a;--line:#e9e4d8}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;color:var(--ink);background:linear-gradient(135deg,#e9f0e8,#f8f0e2 52%,#e5eee8);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}button{font:inherit;cursor:pointer}.shell{width:min(100%,740px);min-height:640px;overflow:hidden;border:1px solid #fff;border-radius:28px;background:var(--paper);box-shadow:0 24px 70px #0c2b252b}.ribbon{height:9px;background:linear-gradient(90deg,var(--red) 0 33%,var(--gold) 33% 66%,var(--pine2) 66%)}.content{width:min(100%,610px);margin:auto;padding:42px 30px 38px}.eyebrow{text-align:center;color:var(--red);font-size:12px;font-weight:800;letter-spacing:.16em}.hero{text-align:center}.tree{margin:24px auto 15px;font-size:100px;filter:drop-shadow(0 12px 5px #123b3520)}h1{margin:10px 0 14px;color:var(--pine);font-family:Georgia,"Nanum Myeongjo",serif;font-size:clamp(36px,7vw,56px);line-height:1.12;letter-spacing:-.05em}.intro{color:var(--muted);font-size:15px;line-height:1.85}.primary,.secondary{min-height:52px;padding:0 23px;border:0;border-radius:14px;font-weight:800}.primary{color:white;background:var(--pine);box-shadow:0 8px 18px #123b352e}.primary:hover{background:var(--pine2);transform:translateY(-1px)}.primary:disabled{opacity:.4;cursor:not-allowed;transform:none}.secondary{color:var(--pine);background:#f0f1e9}.start{display:block;width:min(100%,310px);margin:28px auto 0}.foot{margin-top:15px;color:#9aa49d;font-size:11px}.hidden{display:none!important}.topline{display:flex;justify-content:space-between;margin-bottom:12px;color:var(--red);font-size:12px;font-weight:800;letter-spacing:.08em}.count{color:#89968e}.track{height:7px;overflow:hidden;border-radius:8px;background:#eee}.fill{height:100%;width:20%;background:linear-gradient(90deg,var(--red),var(--gold));transition:width .25s}.num{margin:30px 0 8px;color:var(--gold);font-family:Georgia,serif;font-style:italic}.question{margin:0 0 10px;color:var(--pine);font-size:clamp(23px,4.5vw,30px);line-height:1.45;letter-spacing:-.04em;word-break:keep-all}.hint{margin:0 0 22px;color:var(--muted);font-size:13px}.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:13px;width:100%;min-height:64px;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:white;color:var(--ink);text-align:left;transition:.18s}.option:hover{border-color:#b8c9bd;background:#fbfcf8}.option[aria-pressed=true]{border-color:var(--pine2);background:#edf4ee;box-shadow:inset 0 0 0 1px var(--pine2)}.letter{display:grid;flex:0 0 34px;width:34px;height:34px;place-items:center;border-radius:10px;background:#f1f2ec;color:#71827a;font-size:12px;font-weight:800}.option[aria-pressed=true] .letter{background:var(--pine2);color:white}.option-text{font-size:14px;line-height:1.5;word-break:keep-all}.actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:25px}.text-btn{padding:10px 4px;border:0;background:transparent;color:#89968e;font-size:13px;font-weight:750}.text-btn:disabled{visibility:hidden}.actions .primary{min-width:150px}.result{text-align:center}.result-label{margin:0 0 16px;color:var(--red);font-size:12px;font-weight:850;letter-spacing:.15em}.result-emoji{display:grid;width:118px;height:118px;place-items:center;margin:0 auto 19px;border:1px solid #e3b96899;border-radius:50%;background:#f8f2e5;font-size:64px;box-shadow:0 0 0 9px #e3b96818}.result h2{margin:0 0 10px;color:var(--pine);font-family:Georgia,serif;font-size:clamp(29px,6vw,39px)}.tagline{margin:0 0 22px;color:var(--red);font-weight:800;font-size:14px}.description{padding:19px 20px;border:1px solid #eee8da;border-radius:16px;background:#fbfaf5;color:#5c6e65;text-align:left;font-size:14px;line-height:1.85;word-break:keep-all}.activity-title{margin:25px 0 12px;color:var(--pine);text-align:left;font-size:16px}.activities{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:0;padding:0;list-style:none;text-align:left}.activities li{padding:12px;border-radius:12px;background:#f1f5ef;color:#52675d;font-size:13px;line-height:1.55}.activities li:before{content:"✦";margin-right:8px;color:var(--gold)}.tie{margin:15px 0 0;color:#8c958d;font-size:11px;line-height:1.6}.restart{width:min(100%,300px);margin-top:25px}@media(max-width:560px){body{display:block;padding:0;background:var(--cream)}.shell{width:100%;min-height:100vh;border:0;border-radius:0;box-shadow:none}.content{padding:35px 21px 30px}.tree{margin-top:20px}.num{margin-top:27px}.option{min-height:62px;padding:10px 11px}.option-text{font-size:13px}}@media(max-width:360px){.activities{grid-template-columns:1fr}.content{padding-left:17px;padding-right:17px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="shell">
+<div class="ribbon"></div>
+<section id="intro" class="content hero">
+<p class="eyebrow">CHRISTMAS PERSONALITY TEST</p>
+<div class="tree" aria-hidden="true">🎄</div>
+<h1>나의 크리스마스<br>유형 테스트</h1>
+<p class="intro">반짝이는 크리스마스가 찾아왔어요!<br>5개의 질문에 답하고 나에게 딱 맞는<br>크리스마스 스타일을 발견해 보세요.</p>
+<button id="start" class="primary start">테스트 시작하기 →</button>
+<p class="foot">총 5문항 · 약 1분 소요</p>
+</section>
+<section id="quiz" class="content hidden" aria-labelledby="question">
+<div class="topline"><span>FIND YOUR CHRISTMAS</span><span id="count" class="count">01 / 05</span></div>
+<div class="track" role="progressbar" aria-label="테스트 진행률" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1"><div id="fill" class="fill"></div></div>
+<p id="num" class="num">QUESTION 01</p>
+<h2 id="question" class="question"></h2>
+<p class="hint">가장 나다운 선택 하나를 골라주세요.</p>
+<div id="options" class="options" role="group" aria-label="답변 선택지"></div>
+<div class="actions"><button id="prev" class="text-btn" type="button">← 이전 질문</button><button id="next" class="primary" type="button" disabled>다음 질문 →</button></div>
+</section>
+<section id="result" class="content result hidden" aria-labelledby="resultName">
+<p class="result-label">YOUR CHRISTMAS TYPE IS</p>
+<div id="emoji" class="result-emoji" aria-hidden="true">🕯️</div>
+<h2 id="resultName"></h2>
+<p id="tagline" class="tagline"></p>
+<p id="description" class="description"></p>
+<h3 class="activity-title">🎀 이런 크리스마스 활동을 추천해요</h3>
+<ul id="activities" class="activities"></ul>
+<p id="tie" class="tie hidden"></p>
+<button id="restart" class="primary restart">다시 시작하기 ↻</button>
+</section>
+</main>
+<script>
+"use strict";
+const TYPES={
+ home:{name:"집콕 힐링형",emoji:"🕯️",tagline:"포근한 나만의 시간이 최고의 선물",description:"북적이는 거리보다 따뜻한 집이 더 좋은 당신! 좋아하는 음식과 편안한 공간만 있다면 그 자체로 완벽한 크리스마스예요. 나에게 집중하며 에너지를 충전하는 시간을 소중히 여기는 포근한 휴식파랍니다.",activities:["포근한 잠옷 입고 크리스마스 영화 몰아보기","담요를 덮고 핫초코와 쿠키 즐기기","좋아하는 플레이리스트와 함께 방 꾸미기","직접 만든 디저트로 홈카페 열기"]},
+ party:{name:"파티 인싸형",emoji:"🎉",tagline:"사람들과 함께일 때 행복도 두 배!",description:"크리스마스의 하이라이트는 역시 사람들과 나누는 웃음과 설렘! 새로운 사람을 만나고 다 같이 추억을 만드는 순간에 에너지가 충전돼요. 분위기를 즐겁게 이끄는 당신은 어디서나 파티의 중심이 될 수 있어요.",activities:["친구들과 드레스 코드 맞춰 홈파티 하기","크리스마스 마켓과 야외 축제 구경하기","선물 교환 게임과 보드게임 즐기기","캐럴 틀고 포토 부스에서 단체 사진 남기기"]},
+ romance:{name:"로맨틱 감성형",emoji:"💗",tagline:"작은 순간도 영화처럼 간직하고 싶어",description:"반짝이는 조명, 잔잔한 음악, 마음을 담은 작은 선물까지. 당신은 크리스마스의 분위기와 디테일을 온전히 느끼는 감성파예요. 소중한 사람과 특별한 순간을 만들거나 혼자만의 낭만을 즐기는 것도 좋아해요.",activities:["따뜻한 조명이 있는 레스토랑에서 식사하기","손편지와 취향을 담은 선물 주고받기","크리스마스 야경 산책하며 사진 찍기","캔들 켜고 연말 플레이리스트 감상하기"]},
+ travel:{name:"겨울 여행형",emoji:"⛷️",tagline:"새로운 풍경 속에서 만드는 겨울의 추억",description:"익숙한 일상에서 벗어나 새로운 풍경을 만날 때 가장 설레는 당신! 눈 내리는 거리와 낯선 동네의 분위기를 찾아 떠나는 모험가예요. 계획하는 순간부터 여행의 즐거움이 시작되는 타입이랍니다.",activities:["눈 내리는 겨울 바다나 산으로 당일치기 여행","기차 타고 근교 크리스마스 마을 방문하기","스키·보드 또는 눈썰매 즐기기","겨울 감성 숙소에서 1박 2일 보내기"]}
+};
+const QUESTIONS=[
+{q:"크리스마스 당일, 눈을 뜨자마자 하고 싶은 일은?",a:[["늦잠 실컷 자고 따뜻한 이불 속에서 뒹굴기","home"],["친구들 단톡방에 연락해 오늘의 약속 잡기","party"],["창밖을 보며 오늘의 분위기를 천천히 느끼기","romance"],["일찍 일어나 새로운 곳으로 떠날 준비하기","travel"]]},
+{q:"크리스마스 선물로 가장 받고 싶은 것은?",a:[["포근한 담요나 향초처럼 휴식을 위한 아이템","home"],["친구들과 함께 즐길 수 있는 파티 티켓","party"],["정성스러운 손편지와 의미 있는 작은 선물","romance"],["어디론가 떠날 수 있는 여행 상품권","travel"]]},
+{q:"길을 걷다 눈이 펑펑 내리기 시작한다면?",a:[["따뜻한 카페나 집으로 들어가 눈 구경하기","home"],["친구들에게 영상통화 걸어 이 순간을 공유하기","party"],["눈을 맞으며 감성적인 사진 한 장 남기기","romance"],["눈 쌓인 풍경을 찾아 조금 더 멀리 걸어가기","travel"]]},
+{q:"내가 꿈꾸는 완벽한 크리스마스 저녁은?",a:[["배달 음식과 영화가 있는 조용한 저녁","home"],["음악과 웃음소리가 끊이지 않는 파티","party"],["소중한 사람과 맛있는 식사를 하는 시간","romance"],["여행지에서 만나는 특별한 야경과 풍경","travel"]]},
+{q:"올해 크리스마스를 한 단어로 기억한다면?",a:[["충전 — 나를 돌보며 편안하게 보낸 하루","home"],["열정 — 모두와 신나게 웃고 즐긴 하루","party"],["설렘 — 마음에 오래 남을 순간을 만든 하루","romance"],["모험 — 새로운 장소와 경험을 만난 하루","travel"]]}
+];
+const $=id=>document.getElementById(id);
+let current=0,answers=Array(QUESTIONS.length).fill(null);
+function screen(name){$("intro").classList.toggle("hidden",name!=="intro");$("quiz").classList.toggle("hidden",name!=="quiz");$("result").classList.toggle("hidden",name!=="result")}
+function startTest(){current=0;answers=Array(QUESTIONS.length).fill(null);screen("quiz");renderQuestion()}
+function renderQuestion(){
+ const q=QUESTIONS[current],n=current+1;
+ $("count").textContent=String(n).padStart(2,"0")+" / 05";$("num").textContent="QUESTION "+String(n).padStart(2,"0");$("question").textContent=q.q;
+ $("fill").style.width=(n/5*100)+"%";$("quiz").querySelector('[role="progressbar"]').setAttribute("aria-valuenow",String(n));
+ $("options").replaceChildren();
+ q.a.forEach(([label,type],i)=>{const b=document.createElement("button");b.type="button";b.className="option";b.setAttribute("aria-pressed",String(answers[current]===i));const letter=document.createElement("span");letter.className="letter";letter.textContent=String.fromCharCode(65+i);letter.setAttribute("aria-hidden","true");const t=document.createElement("span");t.className="option-text";t.textContent=label;b.append(letter,t);b.addEventListener("click",()=>{answers[current]=i;renderQuestion()});$("options").append(b)});
+ $("prev").disabled=current===0;$("next").disabled=answers[current]===null;$("next").textContent=current===4?"결과 확인하기 ✦":"다음 질문 →";
+}
+function calculate(){
+ const scores={home:0,party:0,romance:0,travel:0},types=answers.map((a,i)=>QUESTIONS[i].a[a][1]);
+ types.forEach(t=>scores[t]++);
+ const max=Math.max(...Object.values(scores)),tied=Object.keys(scores).filter(t=>scores[t]===max);
+ if(tied.length===1)return{type:tied[0],tie:false};
+ for(let i=types.length-1;i>=0;i--)if(tied.includes(types[i]))return{type:types[i],tie:true};
+ return{type:tied[0]||"home",tie:true};
+}
+function showResult(){
+ const r=calculate(),info=TYPES[r.type];
+ $("emoji").textContent=info.emoji;$("resultName").textContent=info.name;$("tagline").textContent=info.tagline;$("description").textContent=info.description;$("activities").replaceChildren();
+ info.activities.forEach(s=>{const li=document.createElement("li");li.textContent=s;$("activities").append(li)});
+ $("tie").textContent=r.tie?"두 유형 이상의 점수가 같아, 동점 후보 중 가장 최근에 선택한 취향을 반영했어요.":"";$("tie").classList.toggle("hidden",!r.tie);screen("result");$("restart").focus();
+}
+$("start").addEventListener("click",startTest);$("next").addEventListener("click",()=>{if(answers[current]===null)return;if(current<4){current++;renderQuestion()}else showResult()});$("prev").addEventListener("click",()=>{if(current>0){current--;renderQuestion()}});$("restart").addEventListener("click",startTest);
+</script>
+</body>
+</html>
